@@ -8,4 +8,5 @@
 [2022-04-12 21:57 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-04-21 20:30 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-04-27 00:15 -0800] perf(routing): cache deterministic peer RTT buckets
+[2022-04-27 16:40 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
