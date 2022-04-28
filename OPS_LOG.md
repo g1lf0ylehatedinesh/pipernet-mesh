@@ -9,4 +9,5 @@
 [2022-04-21 20:30 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-04-27 00:15 -0800] perf(routing): cache deterministic peer RTT buckets
 [2022-04-27 16:40 -0800] perf(routing): cache deterministic peer RTT buckets
+[2022-04-27 17:02 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
