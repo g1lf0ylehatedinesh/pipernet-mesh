@@ -12,4 +12,5 @@
 [2022-04-27 17:02 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-05-20 02:41 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-05-20 03:45 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2022-05-20 21:27 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
