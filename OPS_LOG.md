@@ -16,4 +16,5 @@
 [2022-05-28 23:06 -0800] chore: remove unused header includes
 [2022-06-09 19:15 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-06-09 23:01 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2022-06-09 23:51 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
