@@ -28,4 +28,5 @@
 [2022-08-01 15:41 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2022-08-01 16:45 -0800] chore: remove unused header includes
 [2022-08-31 00:59 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2022-08-31 02:32 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
