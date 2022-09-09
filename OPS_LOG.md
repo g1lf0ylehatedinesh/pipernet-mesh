@@ -30,4 +30,5 @@
 [2022-08-31 00:59 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-08-31 02:32 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-08-31 16:52 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2022-09-09 03:23 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
