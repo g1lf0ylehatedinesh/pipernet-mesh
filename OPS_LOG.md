@@ -33,4 +33,5 @@
 [2022-09-09 03:23 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-09-21 02:24 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-09-21 23:33 -0800] chore: remove unused header includes
+[2022-09-22 21:20 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
