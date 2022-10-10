@@ -41,4 +41,5 @@
 [2022-10-09 01:30 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-10-09 14:48 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-10-10 00:49 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2022-10-10 01:07 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
