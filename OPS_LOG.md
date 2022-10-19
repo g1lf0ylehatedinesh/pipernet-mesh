@@ -44,4 +44,5 @@
 [2022-10-10 01:07 -0800] perf(routing): cache deterministic peer RTT buckets
 [2022-10-10 20:31 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-10-13 17:06 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2022-10-19 02:46 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
