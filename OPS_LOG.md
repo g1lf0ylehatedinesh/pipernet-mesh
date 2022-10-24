@@ -45,4 +45,5 @@
 [2022-10-10 20:31 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-10-13 17:06 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2022-10-19 02:46 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2022-10-24 02:54 -0800] chore: remove unused header includes
 ```
