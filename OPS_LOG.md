@@ -54,4 +54,5 @@
 [2022-11-02 23:16 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-11-18 15:35 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-11-20 15:32 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2022-11-22 17:48 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
