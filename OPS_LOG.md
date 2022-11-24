@@ -57,4 +57,5 @@
 [2022-11-22 17:48 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2022-11-23 15:45 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-11-23 17:58 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2022-11-23 21:55 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
