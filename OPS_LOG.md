@@ -64,4 +64,5 @@
 [2022-12-19 17:43 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-12-21 23:31 -0800] chore: remove unused header includes
 [2022-12-22 02:29 -0800] chore: remove unused header includes
+[2022-12-22 20:47 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
