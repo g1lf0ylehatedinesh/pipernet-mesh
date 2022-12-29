@@ -68,4 +68,5 @@
 [2022-12-27 01:23 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-12-27 16:41 -0800] chore: remove unused header includes
 [2022-12-28 20:52 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2022-12-28 22:48 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
