@@ -72,4 +72,5 @@
 [2023-01-10 00:03 -0800] chore: remove unused header includes
 [2023-01-10 01:42 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-01-10 03:43 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2023-01-10 17:15 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
