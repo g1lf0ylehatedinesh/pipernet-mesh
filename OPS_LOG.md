@@ -82,4 +82,5 @@
 [2023-02-04 15:08 -0800] chore: remove unused header includes
 [2023-02-04 19:28 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-02-07 02:37 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2023-02-17 01:45 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
