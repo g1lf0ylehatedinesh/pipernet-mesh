@@ -87,4 +87,5 @@
 [2023-03-01 03:56 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-03-01 16:03 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-03-03 00:28 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2023-03-03 14:37 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
