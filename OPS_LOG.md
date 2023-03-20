@@ -90,4 +90,5 @@
 [2023-03-03 14:37 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-03-03 14:40 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-03-06 17:55 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2023-03-20 14:54 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
