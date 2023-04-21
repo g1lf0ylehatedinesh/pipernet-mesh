@@ -96,4 +96,5 @@
 [2023-04-18 17:25 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-04-20 02:23 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-04-20 20:42 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2023-04-20 23:16 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
