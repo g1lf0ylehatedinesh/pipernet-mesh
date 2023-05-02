@@ -97,4 +97,5 @@
 [2023-04-20 02:23 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-04-20 20:42 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2023-04-20 23:16 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2023-05-02 14:11 -0800] chore: remove unused header includes
 ```
