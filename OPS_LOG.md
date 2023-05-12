@@ -100,4 +100,5 @@
 [2023-05-02 14:11 -0800] chore: remove unused header includes
 [2023-05-05 21:54 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-05-11 00:52 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2023-05-11 19:59 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
