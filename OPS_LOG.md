@@ -103,4 +103,5 @@
 [2023-05-11 19:59 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-05-13 22:02 -0800] chore: remove unused header includes
 [2023-05-22 00:19 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2023-05-22 17:50 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
