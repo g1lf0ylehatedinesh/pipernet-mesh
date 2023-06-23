@@ -117,4 +117,5 @@
 [2023-06-03 03:17 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-06-04 16:22 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-06-14 17:14 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2023-06-23 01:58 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
