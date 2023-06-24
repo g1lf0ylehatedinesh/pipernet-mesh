@@ -119,4 +119,5 @@
 [2023-06-14 17:14 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2023-06-23 01:58 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-06-23 16:08 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2023-06-23 23:35 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
