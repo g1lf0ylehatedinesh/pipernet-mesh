@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-04-21 20:30 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-04-27 00:15 -0800] perf(routing): cache deterministic peer RTT buckets
 [2022-04-27 16:40 -0800] perf(routing): cache deterministic peer RTT buckets
 [2022-04-27 17:02 -0800] build: enforce -Wall -Wextra -Werror on all translation units
@@ -121,4 +120,5 @@
 [2023-07-14 21:10 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-07-19 00:34 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-07-19 01:20 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2023-07-19 02:01 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
