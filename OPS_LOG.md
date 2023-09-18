@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-06-22 20:28 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-06-29 19:13 -0800] perf(routing): cache deterministic peer RTT buckets
 [2022-07-13 19:34 -0800] chore: remove unused header includes
 [2022-07-18 15:28 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
@@ -121,4 +120,5 @@
 [2023-08-23 20:37 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2023-08-23 22:17 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-09-07 20:53 -0800] chore: remove unused header includes
+[2023-09-18 01:41 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
