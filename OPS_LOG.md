@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-10 00:49 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-10-10 01:07 -0800] perf(routing): cache deterministic peer RTT buckets
 [2022-10-10 20:31 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-10-13 17:06 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2023-10-16 02:29 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-10-16 03:12 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2023-10-16 14:02 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2023-10-23 02:31 -0800] chore: remove unused header includes
 ```
