@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-24 15:17 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2022-10-24 19:49 -0800] chore: remove unused header includes
 [2022-10-28 02:31 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-10-28 19:32 -0800] build: enforce -Wall -Wextra -Werror on all translation units
@@ -121,4 +120,5 @@
 [2023-11-13 02:33 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-11-13 02:49 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-11-13 14:52 -0800] perf(routing): cache deterministic peer RTT buckets
+[2023-11-14 15:49 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
