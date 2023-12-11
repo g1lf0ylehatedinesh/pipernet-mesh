@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-28 19:32 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-11-02 00:41 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-11-02 23:16 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-11-18 15:35 -0800] test(mesh): fuzz malformed UDP discovery datagrams
@@ -121,4 +120,5 @@
 [2023-11-14 15:49 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-11-14 19:51 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-11-25 17:51 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2023-12-11 03:20 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
