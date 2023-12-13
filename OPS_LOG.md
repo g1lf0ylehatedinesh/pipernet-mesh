@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-11-02 23:16 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-11-18 15:35 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2022-11-20 15:32 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2022-11-22 17:48 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2023-11-25 17:51 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-12-11 03:20 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-12-12 16:36 -0800] perf(routing): cache deterministic peer RTT buckets
+[2023-12-12 21:09 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
