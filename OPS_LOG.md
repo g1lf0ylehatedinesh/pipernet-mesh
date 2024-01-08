@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-11-23 17:58 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-11-23 21:55 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2022-12-01 03:21 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2022-12-01 23:46 -0800] chore: remove unused header includes
@@ -121,4 +120,5 @@
 [2023-12-16 15:19 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-12-21 19:02 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-12-29 19:37 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2024-01-08 15:43 -0800] chore: remove unused header includes
 ```
