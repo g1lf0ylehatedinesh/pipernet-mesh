@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-12-27 01:23 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-12-27 16:41 -0800] chore: remove unused header includes
 [2022-12-28 20:52 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-12-28 22:48 -0800] build: enforce -Wall -Wextra -Werror on all translation units
@@ -121,4 +120,5 @@
 [2024-01-25 19:24 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-02-02 14:23 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2024-02-02 21:50 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2024-02-02 22:07 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
