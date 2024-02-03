@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-12-22 20:47 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-12-27 01:23 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-12-27 16:41 -0800] chore: remove unused header includes
 [2022-12-28 20:52 -0800] sec(crypto): switch nonce derivation to constant-time helper
@@ -121,4 +120,5 @@
 [2024-01-25 03:09 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-01-25 19:24 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-02-02 14:23 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2024-02-02 21:50 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
