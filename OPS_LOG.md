@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-12-28 20:52 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2022-12-28 22:48 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2023-01-10 00:03 -0800] chore: remove unused header includes
 [2023-01-10 01:42 -0800] sec(crypto): switch nonce derivation to constant-time helper
@@ -121,4 +120,5 @@
 [2024-02-02 21:50 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-02-02 22:07 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2024-02-09 00:03 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2024-02-09 15:57 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
