@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-02-07 02:37 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-02-17 01:45 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-02-17 14:49 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-03-01 03:56 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2024-03-11 14:40 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-03-18 01:18 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-03-18 02:48 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2024-03-18 20:09 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
