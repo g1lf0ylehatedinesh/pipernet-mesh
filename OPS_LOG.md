@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-03-01 03:56 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-03-01 16:03 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-03-03 00:28 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-03-03 14:37 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2024-03-18 20:09 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-03-26 03:47 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-03-26 15:12 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2024-03-27 22:01 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
