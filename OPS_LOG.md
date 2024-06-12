@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-05-29 22:52 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-05-30 14:50 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2023-06-01 01:39 -0800] chore: remove unused header includes
 [2023-06-01 15:08 -0800] test(mesh): fuzz malformed UDP discovery datagrams
@@ -121,4 +120,5 @@
 [2024-06-09 00:24 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-06-09 21:28 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-06-11 03:23 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2024-06-11 20:51 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
