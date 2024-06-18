@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-06-04 16:22 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-06-14 17:14 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2023-06-23 01:58 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2023-06-23 16:08 -0800] build: enforce -Wall -Wextra -Werror on all translation units
@@ -121,4 +120,5 @@
 [2024-06-12 15:15 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-06-12 19:35 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-06-17 01:34 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2024-06-18 00:27 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
