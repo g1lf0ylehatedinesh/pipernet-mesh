@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-07-04 14:45 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-07-14 15:22 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-07-14 15:59 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-07-14 21:10 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2024-06-18 20:52 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-06-20 03:40 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-06-20 17:23 -0800] perf(routing): cache deterministic peer RTT buckets
+[2024-06-21 00:16 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
