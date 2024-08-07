@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-08-03 23:10 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2023-08-20 03:09 -0800] perf(routing): cache deterministic peer RTT buckets
 [2023-08-20 15:20 -0800] chore: remove unused header includes
 [2023-08-20 16:15 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2024-07-01 23:56 -0800] chore: remove unused header includes
 [2024-07-25 03:36 -0800] perf(routing): cache deterministic peer RTT buckets
 [2024-07-26 17:07 -0800] perf(routing): cache deterministic peer RTT buckets
+[2024-08-07 02:39 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
