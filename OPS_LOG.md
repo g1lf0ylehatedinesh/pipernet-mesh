@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-11-14 15:49 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2023-11-14 19:51 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-11-25 17:51 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2023-12-11 03:20 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2024-12-27 23:10 -0800] chore: remove unused header includes
 [2025-01-06 19:27 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-01-06 19:37 -0800] perf(routing): cache deterministic peer RTT buckets
+[2025-01-20 16:30 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
