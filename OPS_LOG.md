@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-02-02 22:07 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2024-02-09 00:03 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-02-09 15:57 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-02-09 23:28 -0800] chore: remove unused header includes
@@ -121,4 +120,5 @@
 [2025-03-27 19:05 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-03-27 23:53 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-04-08 03:57 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2025-04-08 19:05 -0800] chore: remove unused header includes
 ```
