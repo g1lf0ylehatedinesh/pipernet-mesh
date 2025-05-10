@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-10 01:56 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-03-10 19:19 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2024-03-11 14:40 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-03-18 01:18 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
@@ -121,4 +120,5 @@
 [2025-05-05 21:10 -0800] perf(routing): cache deterministic peer RTT buckets
 [2025-05-08 00:14 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-05-08 03:16 -0800] perf(routing): cache deterministic peer RTT buckets
+[2025-05-10 03:58 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
