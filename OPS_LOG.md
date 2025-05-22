@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-26 03:47 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-03-26 15:12 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-03-27 22:01 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-03-29 16:18 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2025-05-21 03:59 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-05-21 14:15 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-05-21 23:31 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2025-05-21 23:45 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
