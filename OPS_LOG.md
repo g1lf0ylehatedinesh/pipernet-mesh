@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-05-19 01:31 -0800] chore: remove unused header includes
 [2024-05-19 14:58 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-05-24 02:03 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-05-24 03:49 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
@@ -121,4 +120,5 @@
 [2025-07-04 03:03 -0800] chore: remove unused header includes
 [2025-07-04 03:05 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-07-04 20:18 -0800] perf(routing): cache deterministic peer RTT buckets
+[2025-07-06 14:02 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
