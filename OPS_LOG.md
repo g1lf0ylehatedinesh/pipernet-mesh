@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-11 03:23 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-06-11 20:51 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-06-12 03:52 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-06-12 15:15 -0800] sec(crypto): switch nonce derivation to constant-time helper
@@ -121,4 +120,5 @@
 [2025-07-31 17:54 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-07-31 22:40 -0800] chore: remove unused header includes
 [2025-08-07 01:37 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2025-08-07 19:51 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
