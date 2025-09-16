@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-18 16:04 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-06-18 20:52 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-06-20 03:40 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-06-20 17:23 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2025-08-08 16:55 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-08-21 20:17 -0800] perf(routing): cache deterministic peer RTT buckets
 [2025-08-21 23:00 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2025-09-16 01:07 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
