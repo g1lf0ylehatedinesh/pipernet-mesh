@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-21 00:16 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2024-06-21 02:51 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-06-21 22:42 -0800] chore: remove unused header includes
 [2024-06-23 01:15 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
@@ -121,4 +120,5 @@
 [2025-10-04 01:01 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-10-04 02:10 -0800] chore: remove unused header includes
 [2025-10-08 22:53 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2025-10-15 01:03 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
