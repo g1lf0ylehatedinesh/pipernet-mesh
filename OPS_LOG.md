@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-27 03:08 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-07-01 01:26 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-07-01 23:56 -0800] chore: remove unused header includes
 [2024-07-25 03:36 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2025-11-17 16:20 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-11-21 00:33 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-12-10 03:06 -0800] perf(routing): cache deterministic peer RTT buckets
+[2025-12-10 03:10 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
