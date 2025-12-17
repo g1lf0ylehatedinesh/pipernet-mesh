@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-07-25 03:36 -0800] perf(routing): cache deterministic peer RTT buckets
 [2024-07-26 17:07 -0800] perf(routing): cache deterministic peer RTT buckets
 [2024-08-07 02:39 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2024-08-07 03:22 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
@@ -121,4 +120,5 @@
 [2025-12-10 03:10 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-12-10 19:13 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-12-16 14:32 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2025-12-16 23:02 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
