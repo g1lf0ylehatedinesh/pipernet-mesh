@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-09-11 00:06 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2024-09-11 21:45 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-10-02 00:53 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2024-10-02 14:17 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2025-12-23 15:45 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-12-26 16:01 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-12-26 17:42 -0800] perf(routing): cache deterministic peer RTT buckets
+[2025-12-26 21:12 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
