@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-10-11 22:12 -0800] chore: remove unused header includes
 [2024-10-13 17:05 -0800] chore: remove unused header includes
 [2024-10-16 00:04 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2024-10-16 14:07 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2026-01-08 17:07 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-01-16 17:13 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-01-19 01:28 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2026-01-19 19:41 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
