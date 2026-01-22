@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-10-16 14:07 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2024-10-16 15:12 -0800] perf(routing): cache deterministic peer RTT buckets
 [2024-10-16 16:05 -0800] chore: remove unused header includes
 [2024-11-01 03:48 -0800] test(mesh): fuzz malformed UDP discovery datagrams
@@ -121,4 +120,5 @@
 [2026-01-19 19:41 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2026-01-19 21:00 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-01-20 19:00 -0800] chore: remove unused header includes
+[2026-01-22 15:57 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
