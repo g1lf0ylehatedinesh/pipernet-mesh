@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-01-21 01:23 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-01-25 14:44 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-01-25 22:42 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-02-06 19:09 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2026-03-06 14:31 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2026-03-10 16:16 -0800] perf(routing): cache deterministic peer RTT buckets
 [2026-03-10 21:21 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2026-03-10 22:01 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
