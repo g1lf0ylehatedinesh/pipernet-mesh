@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-01-25 22:42 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-02-06 19:09 -0800] perf(routing): cache deterministic peer RTT buckets
 [2025-02-10 03:20 -0800] chore: remove unused header includes
 [2025-02-10 16:22 -0800] sec(crypto): switch nonce derivation to constant-time helper
@@ -121,4 +120,5 @@
 [2026-03-10 21:21 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-03-10 22:01 -0800] perf(routing): cache deterministic peer RTT buckets
 [2026-03-14 01:08 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2026-03-14 03:18 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
