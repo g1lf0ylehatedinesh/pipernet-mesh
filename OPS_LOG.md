@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-18 20:50 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-02-25 03:24 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-02-26 22:43 -0800] chore: remove unused header includes
 [2025-03-04 20:22 -0800] sec(crypto): switch nonce derivation to constant-time helper
@@ -121,4 +120,5 @@
 [2026-03-14 14:22 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2026-03-14 14:56 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-03-14 20:04 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2026-03-18 21:28 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 ```
