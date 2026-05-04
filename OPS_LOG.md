@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-03-27 19:05 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-03-27 23:53 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-04-08 03:57 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-04-08 19:05 -0800] chore: remove unused header includes
@@ -121,4 +120,5 @@
 [2026-04-20 20:34 -0800] chore: remove unused header includes
 [2026-04-20 22:17 -0800] perf(routing): cache deterministic peer RTT buckets
 [2026-04-24 02:00 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2026-05-03 17:41 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
