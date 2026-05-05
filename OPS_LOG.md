@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-10 14:52 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-04-10 16:02 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-04-10 19:14 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-04-18 20:29 -0800] chore: remove unused header includes
@@ -121,4 +120,5 @@
 [2026-05-04 02:28 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2026-05-04 17:01 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2026-05-04 21:17 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2026-05-04 23:05 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
