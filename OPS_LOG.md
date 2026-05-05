@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-08 19:30 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-04-10 03:57 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-04-10 14:52 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-04-10 16:02 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2026-05-03 21:04 -0800] perf(routing): cache deterministic peer RTT buckets
 [2026-05-04 01:15 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-05-04 02:28 -0800] test(mesh): fuzz malformed UDP discovery datagrams
+[2026-05-04 17:01 -0800] fix(c): eliminate potential buffer overread in frame parser
 ```
