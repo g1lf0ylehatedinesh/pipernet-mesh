@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-08 03:16 -0800] perf(routing): cache deterministic peer RTT buckets
 [2025-05-10 03:58 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-05-10 17:48 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-05-10 20:40 -0800] build: enforce -Wall -Wextra -Werror on all translation units
@@ -121,4 +120,5 @@
 [2026-06-03 03:05 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2026-06-03 15:17 -0800] perf(routing): cache deterministic peer RTT buckets
 [2026-06-10 14:36 -0800] fix(c): eliminate potential buffer overread in frame parser
+[2026-06-13 01:31 -0800] chore: remove unused header includes
 ```
