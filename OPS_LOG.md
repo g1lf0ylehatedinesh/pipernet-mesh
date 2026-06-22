@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-10 20:40 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-05-21 03:59 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-05-21 14:15 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2025-05-21 23:31 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
@@ -121,4 +120,5 @@
 [2026-06-13 01:31 -0800] chore: remove unused header includes
 [2026-06-13 02:13 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2026-06-13 03:58 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2026-06-22 00:42 -0800] chore: remove unused header includes
 ```
