@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-06-03 17:28 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-06-04 02:55 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-06-04 03:56 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-06-24 03:00 -0800] build: enforce -Wall -Wextra -Werror on all translation units
@@ -121,4 +120,5 @@
 [2026-07-04 23:25 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-07-12 20:39 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2026-07-16 16:25 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2026-07-16 19:00 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
