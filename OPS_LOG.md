@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-06-28 14:03 -0800] chore: remove unused header includes
 [2025-06-28 17:55 -0800] chore: remove unused header includes
 [2025-07-04 03:03 -0800] chore: remove unused header includes
 [2025-07-04 03:05 -0800] test(mesh): fuzz malformed UDP discovery datagrams
@@ -121,4 +120,5 @@
 [2026-07-27 14:51 -0800] perf(routing): cache deterministic peer RTT buckets
 [2026-07-27 17:02 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2026-08-14 17:13 -0800] chore: remove unused header includes
+[2026-08-14 22:58 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
