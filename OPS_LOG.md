@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-12 02:45 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-07-21 19:05 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-07-21 19:36 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-07-21 21:21 -0800] fix(c): eliminate potential buffer overread in frame parser
@@ -121,4 +120,5 @@
 [2026-09-09 20:11 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2026-09-14 02:19 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2026-09-14 03:24 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2026-09-14 15:13 -0800] chore: remove unused header includes
 ```
