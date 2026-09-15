@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-21 19:36 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-07-21 21:21 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-07-22 20:55 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-07-24 01:58 -0800] sec(crypto): switch nonce derivation to constant-time helper
@@ -121,4 +120,5 @@
 [2026-09-14 03:24 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-09-14 15:13 -0800] chore: remove unused header includes
 [2026-09-14 17:06 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2026-09-14 20:53 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 ```
