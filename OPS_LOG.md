@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-22 20:55 -0800] fix(c): eliminate potential buffer overread in frame parser
 [2025-07-24 01:58 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-07-31 17:54 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-07-31 22:40 -0800] chore: remove unused header includes
@@ -121,4 +120,5 @@
 [2026-09-14 17:06 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2026-09-14 20:53 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2026-09-24 01:07 -0800] sec(crypto): switch nonce derivation to constant-time helper
+[2026-09-24 03:43 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 ```
