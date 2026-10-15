@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-24 01:58 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-07-31 17:54 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-07-31 22:40 -0800] chore: remove unused header includes
 [2025-08-07 01:37 -0800] test(mesh): fuzz malformed UDP discovery datagrams
@@ -121,4 +120,5 @@
 [2026-09-14 20:53 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2026-09-24 01:07 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-09-24 03:43 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
+[2026-10-14 22:51 -0800] perf(routing): cache deterministic peer RTT buckets
 ```
