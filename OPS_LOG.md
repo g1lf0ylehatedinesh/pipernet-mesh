@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-08-08 03:02 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2025-08-08 14:33 -0800] chore: remove unused header includes
 [2025-08-08 16:55 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-08-21 20:17 -0800] perf(routing): cache deterministic peer RTT buckets
@@ -121,4 +120,5 @@
 [2026-10-22 15:00 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2026-10-22 20:18 -0800] net(mesh): reduce peer handshake overhead by 18 bytes
 [2026-11-23 16:34 -0800] build: enforce -Wall -Wextra -Werror on all translation units
+[2026-11-23 17:57 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
