@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-08-08 16:55 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2025-08-21 20:17 -0800] perf(routing): cache deterministic peer RTT buckets
 [2025-08-21 23:00 -0800] test(mesh): fuzz malformed UDP discovery datagrams
 [2025-09-16 01:07 -0800] test(mesh): fuzz malformed UDP discovery datagrams
@@ -121,4 +120,5 @@
 [2026-11-23 16:34 -0800] build: enforce -Wall -Wextra -Werror on all translation units
 [2026-11-23 17:57 -0800] sec(crypto): switch nonce derivation to constant-time helper
 [2026-11-25 00:06 -0800] perf(routing): cache deterministic peer RTT buckets
+[2026-11-25 19:20 -0800] sec(crypto): switch nonce derivation to constant-time helper
 ```
