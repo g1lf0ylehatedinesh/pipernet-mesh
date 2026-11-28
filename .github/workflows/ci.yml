@@ -1,0 +1,11 @@
+name: PiperNet C Build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with -Wall -Wextra -Werror
+        run: |
+          make
+          ./mesh_node 9001
